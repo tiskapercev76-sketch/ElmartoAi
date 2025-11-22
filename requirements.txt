@@ -1,0 +1,6 @@
+pytelegrambotapi==4.15.2
+pandas
+numpy
+python-dotenv
+openai
+pyarrow
